@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07090d">
+<meta name="description" content="KRYVEX Studio — cinematic video editing for creators, brands and celebrations. Reels, Shorts, promos and wedding films.">
+<title>KRYVEX Studio — Edit With Impact</title>
+<style>
+:root{--bg:#07090d;--panel:#0d121b;--line:#202a39;--text:#f4f7fb;--muted:#9aa8ba;--blue:#63aaff;--cyan:#9bd5ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 8%,#10223a 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.18em;font-size:1rem}.brand img{width:42px;height:42px;object-fit:cover;border-radius:50%;border:1px solid #8297b755}.brand span{display:block;font-size:.58rem;letter-spacing:.35em;color:var(--muted);font-weight:600}
+.links{display:flex;gap:26px;color:#b9c4d2;font-size:.88rem}.links a:hover{color:var(--cyan)}
+.hero{min-height:610px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:50px;padding:70px 0 82px}
+.kicker{color:var(--blue);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(3.5rem,8vw,7.2rem);line-height:.91;letter-spacing:-.075em;margin:20px 0 24px;font-weight:950}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px #8fc7ff;text-shadow:0 0 28px #3d8fff30}
+.lead{max-width:550px;color:#b4c0cf;font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:4px;border:1px solid #5b9ee8;color:#eaf5ff;font-weight:800;font-size:.86rem;letter-spacing:.03em}.btn.primary{background:linear-gradient(120deg,#2366ae,#75baff);color:#06101d;border:0}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.hero-art{position:relative;min-height:390px;border:1px solid #5a8bc244;border-radius:12px;background:linear-gradient(145deg,#142438aa,#080c13 65%);display:grid;place-items:center;overflow:hidden;box-shadow:0 28px 90px #0009}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #76baff33;border-radius:50%;width:330px;height:330px}.hero-art:after{width:440px;height:440px}
+.hero-art img{width:min(74%,320px);height:auto;z-index:1;mix-blend-mode:screen;opacity:.9;filter:drop-shadow(0 0 32px #348dff55)}
+.art-tag{position:absolute;bottom:18px;left:20px;color:#a9c9ed;font-size:.65rem;letter-spacing:.25em}
+section{padding:82px 0;border-top:1px solid #ffffff12}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.02;letter-spacing:-.055em;margin:12px 0 0}.section-note{max-width:390px;color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#111a27,#0a0e15);border:1px solid var(--line);padding:25px;border-radius:7px;min-height:190px;transition:.2s}.card:hover{border-color:#559ce5;transform:translateY(-3px)}.num{color:var(--blue);font-size:.68rem;letter-spacing:.2em;font-weight:800}.card h3{font-size:1.25rem;margin:17px 0 7px}.card p{color:var(--muted);font-size:.9rem;margin:0}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.work{min-height:210px;padding:24px;border:1px dashed #45617f;background:linear-gradient(135deg,#101b2a,#090d14);border-radius:7px;display:flex;flex-direction:column;justify-content:space-between}.work .placeholder{color:#8bbef2;font-size:.68rem;letter-spacing:.18em}.work h3{margin:24px 0 2px}.work p{margin:0;color:var(--muted);font-size:.86rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:2px solid #438dd8;padding-top:16px}.step b{color:var(--blue);font-size:.72rem;letter-spacing:.18em}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:.88rem;margin:0}
+.cta{padding:38px;border:1px solid #355477;border-radius:8px;background:radial-gradient(ellipse at 90% 20%,#16345a 0,transparent 50%),#0b111a;display:flex;justify-content:space-between;align-items:center;gap:28px}.cta p{color:var(--muted);max-width:520px;margin-bottom:0}
+footer{padding:26px 0 34px;color:#77869a;font-size:.78rem;display:flex;justify-content:space-between;gap:15px;border-top:1px solid #ffffff12}
+@media(max-width:760px){.wrap{width:min(100% - 28px,600px)}nav{height:70px}.links{gap:13px;font-size:.75rem}.links a:nth-child(2){display:none}.hero{grid-template-columns:1fr;gap:30px;padding:58px 0}.hero-art{min-height:290px}.grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-note{margin-top:12px}.steps{grid-template-columns:1fr 1fr}.cta{display:block}.cta .btn{margin-top:20px}}
+@media(max-width:460px){.grid,.work-grid,.steps{grid-template-columns:1fr}.brand{font-size:.85rem}.brand img{width:36px;height:36px}h1{font-size:3.55rem}.hero-art{min-height:250px}section{padding:62px 0}footer{display:block}footer span{display:block;margin:5px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#top"><img src="assets/kryvex-watermark.png" alt="KRYVEX emblem"><div>KRYVEX<span>CREATIVE MOTION STUDIO</span></div></a>
+  <div class="links"><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+</nav>
+<header class="hero" id="top">
+  <div>
+    <div class="kicker">Creative video editing studio</div>
+    <h1>EDIT WITH<br><em>IMPACT.</em></h1>
+    <p class="lead">We turn raw footage into cinematic, engaging content for creators, brands and celebrations. Sharp pacing. Refined colour. Sound that moves the story.</p>
+    <div class="actions"><a class="btn primary" href="https://www.instagram.com/kryvex._studio/" target="_blank" rel="noopener">START A PROJECT ↗</a><a class="btn" href="#work">EXPLORE WORK</a></div>
+  </div>
+  <div class="hero-art"><img src="assets/kryvex-watermark.png" alt="KRYVEX Studio chrome emblem"><div class="art-tag">BEYOND THE FRAME · EST. 2026</div></div>
+</header>
+<section id="services">
+  <div class="section-head"><div><div class="kicker">What we create</div><h2>Made to move<br>your audience.</h2></div><p class="section-note">From short-form social content to polished cinematic stories, every edit is shaped around its purpose, platform and audience.</p></div>
+  <div class="grid">
+    <article class="card"><div class="num">01 / SOCIAL</div><h3>Reels & Shorts</h3><p>Creator edits, short-form storytelling, captions, rhythm-led cuts and engaging pacing.</p></article>
+    <article class="card"><div class="num">02 / CINEMATIC</div><h3>Automotive & Lifestyle</h3><p>Atmospheric visuals, motion details, sound design and cinematic colour finishing.</p></article>
+    <article class="card"><div class="num">03 / BRAND</div><h3>Promotional Videos</h3><p>Product, creator and business promos with a clear visual message.</p></article>
+    <article class="card"><div class="num">04 / EVENTS</div><h3>Wedding Highlights</h3><p>Story-led highlight edits that capture the energy of meaningful celebrations.</p></article>
+    <article class="card"><div class="num">05 / FINISHING</div><h3>Colour & Sound</h3><p>Colour refinement, audio polish, transitions and platform-ready exports.</p></article>
+    <article class="card"><div class="num">06 / CUSTOM</div><h3>Made to Brief</h3><p>Editing tailored to your references, creative direction and delivery requirements.</p></article>
+  </div>
+</section>
+<section id="work">
+  <div class="section-head"><div><div class="kicker">Selected work</div><h2>The edit speaks.</h2></div><p class="section-note">Add your strongest finished edits in these spaces before sending this portfolio to potential clients. Only show work you have permission to share.</p></div>
+  <div class="work-grid">
+    <article class="work"><div class="placeholder">PROJECT 01 · VIDEO PREVIEW</div><div><h3>Cinematic Reel</h3><p>Colour · Sound design · Storytelling</p></div></article>
+    <article class="work"><div class="placeholder">PROJECT 02 · VIDEO PREVIEW</div><div><h3>Automotive Edit</h3><p>Motion · Beat sync · Atmosphere</p></div></article>
+    <article class="work"><div class="placeholder">PROJECT 03 · VIDEO PREVIEW</div><div><h3>Creator Short</h3><p>Hook · Captions · Retention pacing</p></div></article>
+    <article class="work"><div class="placeholder">PROJECT 04 · VIDEO PREVIEW</div><div><h3>Event Highlight</h3><p>Story · Music · Cinematic finish</p></div></article>
+  </div>
+</section>
+<section id="process">
+  <div class="kicker">How we work</div><h2>From raw footage<br>to final frame.</h2>
+  <div class="steps" style="margin-top:34px">
+    <div class="step"><b>01 / BRIEF</b><h3>Understand</h3><p>Share your idea, audience, references and deadline.</p></div>
+    <div class="step"><b>02 / EDIT</b><h3>Create</h3><p>We shape the story, pacing, colour and sound.</p></div>
+    <div class="step"><b>03 / REVIEW</b><h3>Refine</h3><p>Review the preview and share clear feedback.</p></div>
+    <div class="step"><b>04 / DELIVER</b><h3>Publish</h3><p>Receive the agreed final export for your platform.</p></div>
+  </div>
+</section>
+<section id="contact">
+  <div class="cta"><div><div class="kicker">Your next video starts here</div><h2>Let's create<br>something memorable.</h2><p>Tell us what you're building. We'll discuss the style, scope and timeline for your next edit.</p></div><a class="btn primary" href="https://www.instagram.com/kryvex._studio/" target="_blank" rel="noopener">DM KRYVEX ↗</a></div>
+</section>
+<footer><span>© 2026 KRYVEX Studio · Indore, India</span><span>REELS · SHORTS · CINEMATIC · BRAND CONTENT</span></footer>
+</div>
+</body>
+</html>
